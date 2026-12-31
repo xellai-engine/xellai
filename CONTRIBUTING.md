@@ -29,9 +29,20 @@ Thanks for your interest in helping. Xellai is at the planning stage, so ideas a
    ```
 
    These apply once the first Rust code lands.
-5. Open the pull request, explain what changed and why, and link the issue.
+5. Open the pull request. The description box is already filled with our format, so complete each section.
 
 A maintainer will review it and may ask for changes. That's a normal part of the process.
+
+### Pull request titles
+
+Use `type: short description`, such as `fix: stop carts from accepting negative quantities`.
+
+- `feat`: a new feature
+- `fix`: a bug fix
+- `docs`: documentation only
+- `refactor`: a code change that doesn't change behavior
+- `test`: adding or fixing tests
+- `chore`: maintenance, such as settings and dependencies
 
 ## Working on commerce code
 

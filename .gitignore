@@ -11,3 +11,7 @@
 .idea/
 .vscode/
 .DS_Store
+
+# Private planning notes
+/docs/
+/ROADMAP.md

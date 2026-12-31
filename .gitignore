@@ -1,0 +1,13 @@
+# Rust
+/target/
+**/*.rs.bk
+
+# Local settings and secrets
+.env
+.env.*
+!.env.example
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
